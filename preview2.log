@@ -1,0 +1,32 @@
+C:\temp\source\mcp\Program.cs(34,5): warning CS0162: Unreachable code detected [C:\temp\source\mcp\mcpcanceltest.csproj]
+C:\temp\source\mcp\Program.cs(37,5): warning CS0162: Unreachable code detected [C:\temp\source\mcp\mcpcanceltest.csproj]
+2/24/2026 12:57:57 AM=========> ######Starting up TEST: CancelToken client/server mode: both for version: 0.9.0-preview.2+1a6c0ddac976d7b35a91bd7f63ca93cf7483e9fc
+2/24/2026 12:57:58 AM=========> Token event registered for: CLIENT CTS Token
+2/24/2026 12:57:58 AM=========> Token event registered for: SERVER Echo Token
+2/24/2026 12:57:58 AM=========> Server Side Echo Request Started
+2/24/2026 12:58:02 AM=========> Token cancel request for: CLIENT CTS Token
+2/24/2026 12:58:02 AM=========> Client successfully caught OperationCanceledException. Client-side cancellation works!
+2/24/2026 12:58:08 AM=========> Server request done normally (CANCEL FAILURE) cancelToken.CanBeCanceled: True  cancelToken.IsCancellationRequested: False
+Done, Tasks Completed:
+	Runtime Delay: True
+	Server: False
+	Client: True
+2/24/2026 12:58:10 AM=========> ######Starting up TEST: DisposeSocket client/server mode: both for version: 0.9.0-preview.2+1a6c0ddac976d7b35a91bd7f63ca93cf7483e9fc
+2/24/2026 12:58:12 AM=========> Token event registered for: SERVER Echo Token
+2/24/2026 12:58:12 AM=========> Server Side Echo Request Started
+2/24/2026 12:58:14 AM=========> Client caught exception: ModelContextProtocol.McpException Message: Streamable HTTP POST response completed without a reply to request with ID: 2
+2/24/2026 12:58:22 AM=========> Server request done normally (CANCEL FAILURE) cancelToken.CanBeCanceled: True  cancelToken.IsCancellationRequested: False
+Done, Tasks Completed:
+	Runtime Delay: True
+	Server: False
+	Client: True
+2/24/2026 12:58:24 AM=========> ######Starting up TEST: DisposeMCSClient client/server mode: both for version: 0.9.0-preview.2+1a6c0ddac976d7b35a91bd7f63ca93cf7483e9fc
+2/24/2026 12:58:25 AM=========> Token event registered for: SERVER Echo Token
+2/24/2026 12:58:25 AM=========> Server Side Echo Request Started
+2/24/2026 12:58:27 AM=========> Token cancel request for: SERVER Echo Token
+2/24/2026 12:58:27 AM=========> Client successfully caught OperationCanceledException. Client-side cancellation works!
+2/24/2026 12:58:28 AM=========> Server got cancelToken cancel (SUCCESS)
+Done, Tasks Completed:
+	Runtime Delay: True
+	Server: False
+	Client: True

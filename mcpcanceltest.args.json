@@ -1,0 +1,29 @@
+{
+  "FileVersion": 2,
+  "Id": "7a9fe8b9-d0a4-8024-acf9-7a23c1dd5092",
+  "Items": [
+    {
+      "Id": "23125672-c5ed-46d5-bc8b-c0cf1d6e5d0e",
+      "Command": "client"
+    },
+    {
+      "Id": "c7aecf37-bdce-41da-904a-b67ec10a958e",
+      "Command": "--debug"
+    },
+    {
+      "Id": "1a40e3ec-f963-419f-bdd2-7b2473e128c9",
+      "Command": "mode",
+      "ExclusiveMode": true,
+      "Items": [
+        {
+          "Id": "15fd7c9f-9d44-4221-a211-5dcb4ed7e755",
+          "Command": "--disposeSocket"
+        },
+        {
+          "Id": "dbe868a4-ed79-4aea-af39-461249afd85f",
+          "Command": "--disposeMCS"
+        }
+      ]
+    }
+  ]
+}
